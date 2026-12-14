@@ -4,7 +4,7 @@
   "description": "React Architecture & Machine Coding Lab - Interactive LLD, Machine Coding Challenges, and Architectural Guides",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "parcel index.html",
+    "start": "mkdir -p dist && cp -r public/* dist/ && parcel index.html",
     "generate:sitemap": "node scripts/generate-sitemap.js",
     "build": "node scripts/generate-sitemap.js && parcel build index.html && cp -r public/* dist/ && node scripts/fix-html.js"
   },
