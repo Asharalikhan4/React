@@ -22,6 +22,7 @@ import reactivity from 'bundle-text:../../Optimization Techniques/Reactivity in 
 // Frontend System Design
 import systemDesign55 from 'bundle-text:../../Frontend System Design Questions/55 Frontend System Design Concepts (React Focused).md';
 import youtubeDesign from 'bundle-text:../../Frontend System Design Questions/Sample- Design a video streaming app like youtube.md';
+import foodOrderingDesign from 'bundle-text:../../Frontend System Design Questions/Design an food order app like Swiggy, Ubereats.md';
 
 // Web Fundamentals
 import browserRendering from 'bundle-text:../../Web Fundamentals/How a web page is rendered in the browser.md';
@@ -60,6 +61,7 @@ export const articleContentMap: Record<string, string> = {
   
   'frontend-system-design-55-concepts': systemDesign55,
   'system-design-youtube-app': youtubeDesign,
+  'system-design-food-ordering-app': foodOrderingDesign,
   
   'how-web-page-is-rendered': browserRendering,
   'cdn-content-delivery-network': cdn,

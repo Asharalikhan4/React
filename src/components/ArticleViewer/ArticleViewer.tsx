@@ -76,6 +76,17 @@ const ArticleViewer: React.FC<ArticleViewerProps> = ({
       </h${depth}>`;
     };
 
+    const defaultImageRenderer = renderer.image;
+    renderer.image = function (token) {
+      const normalizedHref = token.href
+        ? token.href.replace(/^(?:\.\.\/|\.\/)*public\//, '/')
+        : token.href;
+      return defaultImageRenderer.call(this, {
+        ...token,
+        href: normalizedHref,
+      });
+    };
+
     marked.setOptions({
       renderer,
       gfm: true,
